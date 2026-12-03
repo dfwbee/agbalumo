@@ -1,0 +1,8 @@
+{
+  "name": "Agbalumo",
+  "description": "Agbalumo — Real fruit smoothies interactive flavour slider hero and cold-pressed tasting bar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
